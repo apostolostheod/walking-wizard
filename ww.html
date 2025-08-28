@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Walking Wizard</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="ww.css" />
+    <script src="ww.js"></script>
+  </head>
+  <body>
+    <div class="header">
+      <div class="logo">
+        <img src="img/logo3.png" alt="Walking Wizard Logo" />
+        <p>
+          Walking <br />
+          Wizard
+        </p>
+      </div>
+      <div class="menu">
+        <ul>
+          <li>
+            <a href="">Map</a>
+          </li>
+          <li>
+            <a href="#">About</a>
+          </li>
+          <li>
+            <a href="#">Contact</a>
+          </li>
+        </ul>
+      </div>
+      <div class="toggle-btn">
+        <i class="fas fa-bars"></i>
+      </div>
+      <div class="toggle-menu">
+        <ul>
+          <li><a href="">Map</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="slider">
+      <div class="slider-text">
+        <div class="title">
+          <p>Explore Scenic Routes Across Mythical Lands</p>
+        </div>
+        <div class="subtitle">
+          <p>
+            Find curated walking routes through mountains, villages, and
+            coastline
+          </p>
+          <button type="button" class="btn-booknow">See Map</button>
+        </div>
+      </div>
+      <div class="memo">
+        Steni Dirfyon, Central Evia <br />
+        Nestled at the foot of Mount Dirfys <br />
+        Elevation 440m
+      </div>
+    </div>
+    <br />
+
+    <div class="main">
+      <section class="about-preview">
+        <div class="about">
+          <h1>Take a step through the wild</h1>
+          <hr class="hr" />
+          <p>
+            Every trail tells a story — of earth, air, and ancient footsteps.
+            Our routes are crafted to guide you into landscapes rich with myth
+            and nature.
+          </p>
+          <button type="button" class="btn-learnmore">Learn More</button>
+        </div>
+      </section>
+      <section class="services-wrapper">
+        <div class="services-text">
+          <h1>Why Walk with Us ?</h1>
+          <p>
+            At Walking Wizard, we don’t just guide — we connect. Each trail
+            reveals something authentic, slow, and deeply rooted in Greek nature
+            and culture. We walk not to rush, but to rediscover. Every step
+            invites you into stories etched into ancient stones, forest
+            whispers, and mountain air.
+          </p>
+        </div>
+
+        <div class="cards-section">
+          <div class="card">
+            <img src="img/cards/routes2.jpg" alt="Routes" />
+            <div class="card-info">
+              <p>
+                Wander through carefully selected paths that showcase stunning
+                views, peaceful landscapes, and unforgettable outdoor moments.
+                From mountain trails to coastal roads, each route tells its own
+                story.
+              </p>
+              <br />
+              <h3>Scenic Routes</h3>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="img/cards/locals.avif" alt="Locals" />
+            <div class="card-info">
+              <p>
+                Connect with the people who bring each place to life. Learn
+                about local traditions, taste authentic cuisine, and discover
+                hidden gems only the locals know.
+              </p>
+              <br />
+              <h3>Meet the Locals</h3>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="img/cards/nature.jpg" alt="Nature" />
+            <div class="card-info">
+              <p>
+                Dive into nature's serenity — forests, lakes, rivers, and wild
+                terrain invite you to slow down and breathe deeply. Experience
+                pure, untouched environments away from the noise.
+              </p>
+              <br />
+              <h3>Embrace Nature</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="about-us">
+        <div class="about-text">
+          <h1>About Us</h1>
+          <p>
+            Walking Wizard is dedicated to showcasing the natural beauty and
+            cultural heritage of Greece through curated walking routes. We
+            create immersive experiences for those seeking to discover
+            breathtaking landscapes, ancient paths, traditional villages, and
+            hidden natural treasures. Blending a passion for hiking with deep
+            respect for the environment and local communities, we offer journeys
+            that leave a lasting imprint on the soul.
+            <br />
+            <br />
+            <span
+              ><b>Our mission is to reconnect people with the land </b></span
+            >
+            through slow, mindful, and authentic travel. Through our platform,
+            visitors can explore mapped-out trails, uncover the stories behind
+            each place, engage with local life, and embrace experiences that
+            follow the rhythm of nature. At Walking Wizard, we don’t just offer
+            routes — we offer a way of life rooted in exploration, connection,
+            and authenticity.
+          </p>
+        </div>
+        <div class="about-image">
+          <img src="img/img2.jpg" alt="" />
+        </div>
+      </section>
+      <section class="info">
+        <div class="contact">
+          <h2>Take the First Step</h2>
+          <p>
+            If you’d like to receive more information or stay in touch, enter
+            your email and we’ll get back to you.
+          </p>
+          <form class="contact-form">
+            <input type="email" placeholder="Your email" required />
+            <button type="button" class="btn-contact">Send</button>
+          </form>
+        </div>
+        <div></div>
+        <div class="map">
+          <h3 class="map-title">Available Routes</h3>
+          <div id="routes">Loading...</div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <p>&copy; 2025 Walking Wizard. All rights reserved.</p>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"
+            ><i class="fab fa-facebook-f"></i
+          ></a>
+          <a href="#" aria-label="Instagram"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
